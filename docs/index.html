@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Học Redis với bản đồ 24 chủ đề, 24 mô phỏng tương tác và hướng dẫn thực hành cục bộ.">
+<title>Redis Visual Lab</title><link rel="stylesheet" href="style.css?v=general1">
+<script src="scenarios.js?v=general1" defer></script><script src="workbench.js?v=general1" defer></script><script src="motion.js?v=general1" defer></script><script src="content.js?v=general1" defer></script><script src="app.js?v=general1" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Bỏ qua menu</a>
+<header class="masthead">
+<a class="brand" href="#play/02"><span class="mark" aria-hidden="true"><svg viewBox="0 0 36 36" width="25" height="25"><path fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round" d="m6 13 12-6 12 6-12 6z m0 5 12 6 12-6 M6 23l12 6 12-6"/></svg></span><span>Redis<span class="brand-light"> Visual Lab</span><small>XƯỞNG THỰC HÀNH</small></span></a>
+<nav id="topnav" class="topnav" aria-label="Khu vực"><a href="#play/02">Playground</a><a href="#home">Kiến thức</a><a href="#labs">Thực hành</a></nav>
+<button class="search-trigger" id="open-search"><svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 5 5" stroke="currentColor" stroke-width="2"/></svg><span>Tìm kiến thức</span><kbd>⌘ K</kbd></button>
+</header>
+<div class="shell">
+<aside id="sidebar" class="sidebar" aria-label="Lộ trình học"></aside>
+<main id="main" tabindex="-1"></main>
+</div>
+<dialog id="search-dialog" aria-label="Tìm kiến thức Redis">
+<form method="dialog" class="close-row"><button aria-label="Đóng tìm kiếm">Đóng</button></form>
+<label for="search">Tìm trong 24 chủ đề</label><input id="search" type="search" autocomplete="off" placeholder="Ví dụ: TTL, cache miss, bộ nhớ…">
+<div aria-live="polite" class="search-counter" id="search-counter"></div><ul id="search-results"></ul>
+</dialog>
+<noscript>Hãy bật JavaScript để dùng tìm kiếm và playground.</noscript>
+</body>
+</html>
